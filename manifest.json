@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Tabs Backup",
+  "version": "1.0",
+  "description": "Save and restore your open tabs",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "permissions": [
+    "tabs",
+    "storage"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
